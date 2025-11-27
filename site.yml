@@ -1,0 +1,8 @@
+---
+- name: Hello from AWX
+  hosts: all
+  gather_facts: no
+  tasks:
+    - name: Print hello message
+      debug:
+        msg: "👋 Hello! This playbook is running on {{ inventory_hostname }} at {{ ansible_date_time.iso8601 }}"
