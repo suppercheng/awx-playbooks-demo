@@ -1,0 +1,7 @@
+- name: Debug project path
+  command: pwd
+  register: result
+  changed_when: false
+
+- debug:
+    msg: "Current working dir: {{ result.stdout }}"
