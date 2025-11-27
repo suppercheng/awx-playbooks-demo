@@ -1,8 +1,9 @@
----
 - name: Test Playbook
   hosts: localhost
+  gather_facts: no
   tasks:
     - name: Hello
- debug:
-   msg: "Hello from Git-based playbook!"
+      debug:
+        msg: "Hello from Git-based playbook!"
+
      
